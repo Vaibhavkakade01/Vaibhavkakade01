@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Vaibhav Kakade 👋
 
-<!--
-**Vaibhavkakade01/Vaibhavkakade01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-Year Artificial Intelligence & Data Science Engineering Student
 
-Here are some ideas to get you started:
+💻 Currently learning C++, Python and Programming Fundamentals.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Interested in Software Engineering, Artificial Intelligence
+and Machine Learning.
+
+## 🎯 My Goals
+- Build strong programming fundamentals.
+- Master Data Structures and Algorithms.
+- Develop real-world projects.
+- Become an industry-ready engineer.
+
+## 🛠️ Currently Learning
+- C++
+- Python
+- Mathematics
+- Git & GitHub
+
+## 📫 Connect with Me
+- GitHub: https://github.com/Vaibhavkakade01
+
+---
+
+*Learning every day. Building something better every day.* 🚀
